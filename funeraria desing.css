@@ -1,0 +1,16 @@
+#Formulario {
+  margin-left: 15%;
+  margin-bottom: 30px;
+}
+#navegacion {
+  position: fixed;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+}
+#Funerarias_sucursales {
+  margin-left: 15%;
+}
+.RD_mapa {
+  max-width: 100%;
+}

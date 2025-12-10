@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compra de servicios</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      .price {
+        display: none; /* Ocultar todos los precios por defecto */
+      }
+      /* Mostrar el precio correspondiente */
+      #simplePrice,
+      #normalPrice,
+      #proPrice {
+        display: none;
+      }
+      #serviceSelect:focus ~ .price {
+        display: none; /* Ocultar precios al no estar seleccionado */
+      }
+      #serviceSelect option[value="simple"]:checked ~ #simplePrice {
+        display: block; /* Mostrar precio del servicio simple */
+      }
+      #serviceSelect option[value="normal"]:checked ~ #normalPrice {
+        display: block; /* Mostrar precio del servicio normal */
+      }
+      #serviceSelect option[value="360pro"]:checked ~ #proPrice {
+        display: block; /* Mostrar precio del servicio 360 Pro */
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Funeraria</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Precios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Funeraria Rosario.html">Regresar</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+      <h1 class="text-center">Pedir un Servicio Funerario</h1>
+      <form>
+        <div class="mb-3">
+          <label for="serviceSelect" class="form-label"
+            >Selecciona un servicio</label
+          >
+          <select class="form-select" id="serviceSelect" required>
+            <option value="" disabled selected>Elige un servicio...</option>
+            <option value="simple">Funeral Simple</option>
+            <option value="normal">Funeral Normal</option>
+            <option value="360pro">Funeral 360 Pro MAX Full Content</option>
+          </select>
+        </div>
+        <div class="price" id="simplePrice">Precio: $1,000</div>
+        <div class="price" id="normalPrice">Precio: $2,500</div>
+        <div class="price" id="proPrice">Precio: $5,000</div>
+        <div class="mb-3">
+          <label for="inputName" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="inputName" required />
+        </div>
+        <div class="mb-3">
+          <label for="inputEmail" class="form-label">Email</label>
+          <input type="email" class="form-control" id="inputEmail" required />
+        </div>
+        <div class="mb-3">
+          <label for="inputPhone" class="form-label">Teléfono</label>
+          <input type="tel" class="form-control" id="inputPhone" required />
+        </div>
+        <button type="submit" class="btn btn-primary compra">
+          Enviar Solicitud
+        </button>
+      </form>
+    </div>
+
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center">
+        <p>© 2024 Funeraria Rosario. Su muerte, mi salario.</p>
+      </div>
+    </footer>
+    <script src="./FunerariaScript.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
